@@ -245,3 +245,12 @@ model. A blocked prompt answers 400 with `code` `prompt_rejected` and
 charges nothing; revise the prompt rather than retry
 it. If the screener itself is down the answer is 503 `moderation_unavailable`,
 which is safe to retry; the same holds for 503 `enhance_unavailable`.
+
+## Source and updates
+
+The current version of this skill is always
+`https://azurade.com/.well-known/agent-skills/azurade-generation/SKILL.md`, with its
+digest in `https://azurade.com/.well-known/agent-skills/index.json`. The same file
+is published from https://github.com/Azurade/mcp and listed on skills.sh at
+https://www.skills.sh/azurade/mcp/azurade-generation, where
+`npx skills add azurade/mcp` installs it.
