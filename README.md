@@ -5,6 +5,8 @@
 [![Azurade AI MCP connector](https://glama.ai/mcp/connectors/com.azurade/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.azurade/mcp)
 [![Verified on Appside](https://appside.build/mcp-servers/azurade/badge.svg)](https://appside.build/mcp-servers/azurade/)
 [![Skill on skills.sh](https://img.shields.io/badge/skills.sh-azurade--generation-black?style=flat-square)](https://www.skills.sh/azurade/mcp/azurade-generation)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-azurade-mcp-a0d47bf3/badge.svg)](https://www.tensorblock.co/mcp/servers/github-azurade-mcp-a0d47bf3)
+
 
 Let your agent make images and videos. Azurade puts over 30 image and video models behind one MCP server (Veo 3.1, Seedance 2.5, Wan 2.7, Nano Banana Pro, GPT Image 2.5, Imagen 4 Ultra, FLUX Kontext, Seedream 4.5, Qwen Image and more) and bills them all from one credit balance.
 
